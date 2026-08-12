@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   const [isDark, setIsDark] = useState(false);
@@ -46,14 +47,14 @@ const Navbar = () => {
               className="menu menu-md dropdown-content mt-3 z-[1] p-3 shadow-xl bg-base-100 rounded-2xl w-56 border border-base-200 space-y-1"
             >
               <li>
-                <a href="#hotel-registration" className="font-medium">
+              <Link to="/register" className="font-medium">
                   Hotel Registration
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#dashboard" className="font-medium">
+               <Link to="/dashboard" className="font-medium">
                   Dashboard
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -75,20 +76,20 @@ const Navbar = () => {
         <div className="hidden lg:flex items-center">
           <ul className="flex items-center gap-1 bg-base-200/60 p-1 rounded-full border border-base-300/40">
             <li>
-              <a
-                href="#hotel-registration"
+              <Link
+                to="/register"
                 className="font-medium text-sm px-5 py-2 rounded-full hover:bg-base-100 transition-all block"
               >
                 Hotel Registration
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="#dashboard"
+              <Link
+                to="/dashboard"
                 className="font-medium text-sm px-5 py-2 rounded-full hover:bg-base-100 transition-all block"
               >
                 Dashboard
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
