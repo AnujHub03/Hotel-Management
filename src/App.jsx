@@ -7,6 +7,7 @@ import { Route, Routes } from 'react-router-dom'
 import Home from './Pages/Home'
 import Navbar from './Components/Navbar'
 import HotelRegistrationPage from './Pages/Registration'
+import AdminPanel from './Pages/Dashboard'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,6 +18,7 @@ function App() {
     <Routes>
       <Route path='/' element={<Home/>} />
       <Route path='/register' element={<HotelRegistrationPage/>} />
+      <Route path='/dashboard' element={<AdminPanel/>} />
     </Routes>
     </>
   )
