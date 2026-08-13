@@ -1,0 +1,437 @@
+/* =========================================
+   BOOKING PAGE
+========================================= */
+
+#booking {
+  width: 100%;
+  padding: 25px;
+  height: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+
+/* =========================================
+   MAIN CARD
+========================================= */
+
+#booking .card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+
+/* =========================================
+   CARD HEADER
+========================================= */
+
+#booking .card-header {
+  padding: 22px 25px;
+  border-bottom: 1px solid #eeeeee;
+  background: #ffffff;
+}
+
+#booking .card-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+#bookingForm {
+  padding: 25px;
+}
+
+
+/* =========================================
+   FORM ROW
+========================================= */
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  margin-bottom: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #34495e;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 11px 13px;
+
+  border: 1px solid #d9dee5;
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  font-size: 14px;
+  color: #2c3e50;
+
+  outline: none;
+
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+
+/* Focus */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #3498db;
+
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a0a7af;
+}
+
+
+/* Textarea */
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+
+/* =========================================
+   SMALL LABELS
+========================================= */
+
+.editable-label {
+  margin-left: 6px;
+  color: #27ae60;
+  font-weight: 500;
+}
+
+.rate-label {
+  margin-left: 6px;
+  color: #e67e22;
+  font-weight: 500;
+}
+
+
+/* =========================================
+   SINGLE FIELD
+========================================= */
+
+.single-field {
+  max-width: 300px;
+}
+
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.section-title {
+  margin: 25px 0 12px;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  color: #2c3e50;
+}
+
+
+/* =========================================
+   SELECTED ROOMS
+========================================= */
+
+.selected-rooms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 20px;
+  padding: 12px 15px;
+
+  background: #e8f5e9;
+
+  border: 1px solid #c8e6c9;
+  border-radius: 7px;
+
+  font-size: 14px;
+}
+
+.selected-rooms strong {
+  color: #2e7d32;
+}
+
+.selected-rooms-list {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   FLOOR SECTION
+========================================= */
+
+.floor-section {
+  margin-bottom: 20px;
+
+  border: 1px solid #e3e7eb;
+  border-radius: 8px;
+
+  overflow: hidden;
+
+  background: #ffffff;
+}
+
+
+/* =========================================
+   FLOOR TITLE
+========================================= */
+
+.floor-title {
+  padding: 12px 15px;
+
+  background: #f7f9fb;
+
+  border-bottom: 1px solid #e3e7eb;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #34495e;
+}
+
+
+/* =========================================
+   ROOM SELECTOR
+========================================= */
+
+.room-selector {
+  min-height: 70px;
+
+  padding: 15px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  align-items: center;
+}
+
+
+/* =========================================
+   ROOM BUTTONS
+========================================= */
+
+.room-selector .room {
+  min-width: 55px;
+  padding: 9px 13px;
+
+  border: 1px solid #d5dbe1;
+  border-radius: 6px;
+
+  background: #ffffff;
+
+  cursor: pointer;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #34495e;
+
+  transition: all 0.2s ease;
+}
+
+.room-selector .room:hover {
+  transform: translateY(-1px);
+  border-color: #3498db;
+}
+
+
+/* Available room */
+
+.room-selector .available {
+  background: #e8f5e9;
+  border-color: #a5d6a7;
+  color: #2e7d32;
+}
+
+
+/* Selected room */
+
+.room-selector .selected {
+  background: #3498db;
+  border-color: #3498db;
+  color: #ffffff;
+}
+
+
+/* Occupied room */
+
+.room-selector .occupied {
+  background: #ffebee;
+  border-color: #ef9a9a;
+  color: #c62828;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   DOCUMENT SECTION
+========================================= */
+
+.documents-section {
+  margin-top: 25px;
+}
+
+.docs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+/* =========================================
+   DOCUMENT INPUT
+========================================= */
+
+.docs-container input[type="file"] {
+  width: 100%;
+  padding: 10px;
+
+  border: 1px dashed #cbd3da;
+  border-radius: 7px;
+
+  background: #f8fafc;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.booking-submit {
+  margin-top: 25px;
+
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn {
+  border: none;
+  border-radius: 7px;
+
+  padding: 12px 22px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+
+/* Success button */
+
+.btn-success {
+  background: #27ae60;
+  color: #ffffff;
+}
+
+.btn-success:hover {
+  background: #219653;
+  transform: translateY(-1px);
+
+  box-shadow: 0 4px 10px rgba(39, 174, 96, 0.2);
+}
+
+.btn-success:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .form-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 700px) {
+
+  #booking {
+    padding: 15px;
+  }
+
+  #bookingForm {
+    padding: 18px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .single-field {
+    max-width: 100%;
+  }
+
+  .selected-rooms {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .booking-submit {
+    width: 100%;
+  }
+
+  .btn-success {
+    width: 100%;
+  }
+}

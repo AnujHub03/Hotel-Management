@@ -1,0 +1,324 @@
+/* =========================================
+   CUSTOMERS PAGE
+========================================= */
+
+.customers-page {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  padding: 25px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CARD
+========================================= */
+
+.customers-page .card {
+  width: 100%;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   CARD HEADER
+========================================= */
+
+.customers-page .card-header {
+  padding: 20px 25px;
+
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  border-bottom: 1px solid #eeeeee;
+}
+
+
+.customers-page .card-header h2 {
+  margin: 0;
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  color: #2c3e50;
+}
+
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.customer-search {
+  display: flex;
+
+  align-items: center;
+}
+
+
+.customer-search input {
+  width: 300px;
+
+  max-width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 10px 13px;
+
+  border: 1px solid #d9dee5;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  font-size: 14px;
+
+  color: #2c3e50;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.customer-search input::placeholder {
+  color: #9aa1a8;
+}
+
+
+.customer-search input:focus {
+  border-color: #3498db;
+
+  box-shadow:
+    0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+
+/* =========================================
+   TABLE CONTAINER
+========================================= */
+
+.customers-table-container {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.customers-table-container table {
+  width: 100%;
+
+  min-width: 900px;
+
+  border-collapse: collapse;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.customers-table-container th {
+  padding: 14px 16px;
+
+  background: #f7f9fb;
+
+  border-bottom: 1px solid #e1e5e9;
+
+  text-align: left;
+
+  white-space: nowrap;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  color: #34495e;
+}
+
+
+/* =========================================
+   TABLE BODY
+========================================= */
+
+.customers-table-container td {
+  padding: 14px 16px;
+
+  border-bottom: 1px solid #eeeeee;
+
+  color: #555555;
+
+  white-space: nowrap;
+}
+
+
+.customers-table-container tbody tr {
+  transition: background 0.15s ease;
+}
+
+
+.customers-table-container tbody tr:hover {
+  background: #fafbfc;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.empty-customers {
+  padding: 40px !important;
+
+  text-align: center;
+
+  color: #7f8c8d !important;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   DOCUMENT BADGE
+========================================= */
+
+.document-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 5px 9px;
+
+  border-radius: 5px;
+
+  background: #eaf5fd;
+
+  color: #3498db;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.customer-actions {
+  display: flex;
+
+  gap: 6px;
+}
+
+
+.customer-actions button {
+  padding: 6px 10px;
+
+  border-radius: 5px;
+
+  border: 1px solid #d9dee5;
+
+  background: #ffffff;
+
+  cursor: pointer;
+
+  font-size: 12px;
+
+  transition: all 0.2s ease;
+}
+
+
+.customer-actions button:hover {
+  background: #f3f5f7;
+}
+
+
+/* View */
+
+.customer-actions .view-btn {
+  color: #3498db;
+
+  border-color: #b9dcf5;
+}
+
+
+.customer-actions .view-btn:hover {
+  background: #eaf5fd;
+}
+
+
+/* Edit */
+
+.customer-actions .edit-btn {
+  color: #e67e22;
+
+  border-color: #f5d0a5;
+}
+
+
+.customer-actions .edit-btn:hover {
+  background: #fff4e6;
+}
+
+
+/* Delete */
+
+.customer-actions .delete-btn {
+  color: #e74c3c;
+
+  border-color: #f3b7b2;
+}
+
+
+.customer-actions .delete-btn:hover {
+  background: #ffeded;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+  .customers-page {
+    padding: 15px;
+  }
+
+  .customers-page .card-header {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .customer-search {
+    width: 100%;
+  }
+
+  .customer-search input {
+    width: 100%;
+  }
+
+}
